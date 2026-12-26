@@ -2,8 +2,8 @@
 
 public class TlsHandshakeException : ScanFailedException
 {
-    public TlsHandshakeException(string message, string key, Exception innertException) : base(message, key, innertException)
+    public TlsHandshakeException(string host, Exception innerException)
+        : base($"TLS handshake with {host} failed.", host, innerException)
     {
-        
     }
 }

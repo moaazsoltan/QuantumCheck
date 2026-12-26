@@ -2,11 +2,11 @@
 
 public class ScanFailedException : Exception
 {
-    public string Key { get;  }
+    public string Host { get; }
     
-    public ScanFailedException (string message, string key, Exception innertException)
-        : base (message, innertException)
+    public ScanFailedException(string message, string host, Exception innerException)
+        : base(message, innerException)
     {
-        this.Key = key;
+        Host = host;
     }
 }
